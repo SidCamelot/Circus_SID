@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Circus Imperium</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Alegreya+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--marbre:#ece8e1;--encre:#2b2430;--sable:#d9bf8a;--pourpre:#6b1f4a;--bronze:#9a6a24}
+*{box-sizing:border-box}
+body{margin:0;padding:env(safe-area-inset-top) 12px env(safe-area-inset-bottom);background:var(--marbre);color:var(--encre);font:17px/1.4 "Alegreya Sans",sans-serif}
+h1{font:700 1.6rem Cinzel,serif;color:var(--pourpre);margin:10px 0}
+h2{font-size:1.05rem;margin:0 0 8px}
+svg{display:block;width:100%;max-height:70vh;touch-action:manipulation}
+main{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:12px}
+button,select{font:inherit;min-height:44px;padding:6px 14px;border:2px solid var(--bronze);border-radius:6px;background:#fff;color:var(--encre)}
+button{cursor:pointer;margin:0 6px 6px 0}
+button:focus-visible{outline:3px solid var(--pourpre)}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+td,th{padding:3px 4px;text-align:left;border-bottom:1px solid var(--sable)}
+#journal{max-height:40vh;overflow:auto;margin:0;padding-left:18px}
+.choix{cursor:pointer;fill:#fff8;stroke:var(--pourpre);stroke-width:8}
+</style>
+</head>
+<body>
+<h1>Circus Imperium</h1>
+<svg id="piste" viewBox="0 0 2308 1124" role="img" aria-label="Piste"></svg>
+<main>
+<section><h2 id="titre">Composition de la course</h2><div id="commandes"></div></section>
+<section><h2>Ordre de course</h2><table id="chars"></table></section>
+<section><h2>Chronique</h2><ol id="journal" reversed></ol></section>
+</main>
+<script type="module" src="src/rendu.js"></script>
+</body>
+</html>

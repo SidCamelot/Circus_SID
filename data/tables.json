@@ -1,0 +1,37 @@
+{
+  "virages": [
+    {"min": 1, "max": 10, "cases": 6, "effet": "deporter", "texte": "Possibilité de se déporter d'une ligne vers la corde"},
+    {"min": 11, "max": 60, "cases": 30, "effet": "maintenue", "texte": "Trajectoire maintenue"},
+    {"min": 61, "max": 85, "cases": 15, "effet": "derapage", "lignes": 1, "texte": "Dérapage d'une ligne vers l'extérieur"},
+    {"min": 86, "max": 95, "cases": 6, "effet": "derapage", "lignes": 2, "texte": "Dérapage de 2 lignes vers l'extérieur"},
+    {"min": 96, "max": 100, "cases": 3, "effet": "derapage", "lignes": 3, "texte": "Dérapage de 3 lignes vers l'extérieur"}
+  ],
+  "fouet": [
+    {"min": 1, "max": 5, "cases": 3, "avance": 2},
+    {"min": 6, "max": 30, "cases": 15, "avance": 1},
+    {"min": 31, "max": 35, "cases": 3, "avance": 2, "fin": true},
+    {"min": 36, "max": 40, "cases": 3, "avance": 1, "fin": true},
+    {"min": 41, "max": 60, "cases": 12, "avance": 1, "betes": 1},
+    {"min": 61, "max": 65, "cases": 3, "char": 1},
+    {"min": 66, "max": 70, "cases": 3, "char": 2},
+    {"min": 71, "max": 75, "cases": 3, "char": 3},
+    {"min": 76, "max": 80, "cases": 3, "betes": 1, "char": 1},
+    {"min": 81, "max": 85, "cases": 3, "betes": 1, "char": 2},
+    {"min": 86, "max": 90, "cases": 3, "betes": 1, "char": 3},
+    {"min": 91, "max": 100, "cases": 6, "frenesie": true}
+  ],
+  "mur": [
+    {"min": 1, "max": 1, "char": 3},
+    {"min": 2, "max": 2, "betes": 3},
+    {"min": 3, "max": 5, "char": 3, "betes": 3},
+    {"min": 6, "max": 6, "char": 6, "betes": 6},
+    {"min": 7, "max": 7, "char": 6, "betes": 6, "crash": true},
+    {"min": 8, "max": 8, "char": 6, "betes": 6, "crash": true, "ejection": 0},
+    {"min": 9, "max": 10, "char": 6, "betes": 6, "crash": true, "ejection": -3, "finFrenesie": true}
+  ],
+  "echec": [
+    {"min": 1, "max": 4, "degats": 1},
+    {"min": 5, "max": 7, "degats": 3},
+    {"min": 8, "max": 10, "traine": true}
+  ]
+}
